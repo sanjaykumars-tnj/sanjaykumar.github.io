@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sanjay Kumar S | Senior Backend Engineer</title>
     <meta name="description"
-        content="Portfolio of Sanjay Kumar S, a Backend Engineer at Equinix specializing in Java, Spring Boot, Microservices, Temporal, Kafka, and Distributed Systems.">
+        content="Portfolio of Sanjay Kumar S, a Senior Backend Engineer at Equinix specializing in Java 21, Spring Boot, Microservices, Temporal, Kafka, and Distributed Systems.">
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,6 +27,8 @@
                 <li><a href="#about">About</a></li>
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#skills">Skills</a></li>
+                <li><a href="#architecture">Architecture</a></li>
+                <li><a href="#terminal">CLI Terminal</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#philosophy">Philosophy</a></li>
                 <li><a href="#contact" class="btn-primary">Contact</a></li>
@@ -40,35 +42,83 @@
     <main>
         <!-- Hero Section -->
         <section id="hero" class="hero-section">
-            <div class="container hero-content">
-                <span class="greeting fade-in">Hello, I'm</span>
-                <h1 class="name fade-in delay-1">Sanjay Kumar S</h1>
-                <h2 class="role fade-in delay-2">Backend Engineer</h2>
-                <p class="tagline fade-in delay-3">
-                    Around 4 years of experience building scalable backend systems, microservices, distributed workflows, and cloud-native services across <strong>Equinix</strong>, <strong>Tejas Networks</strong>, and <strong>Zoho</strong>.
-                </p>
+            <div class="container">
+                <div class="hero-grid">
+                    <!-- Left Hero Content -->
+                    <div class="hero-content">
+                        <span class="greeting fade-in">Hello, I'm</span>
+                        <h1 class="name fade-in delay-1">Sanjay Kumar S</h1>
+                        <h2 class="role fade-in delay-2">Backend Engineer</h2>
+                        <p class="tagline fade-in delay-3">
+                            Around 4 years of experience building scalable backend systems, microservices, distributed workflows, and cloud-native services across <strong>Equinix</strong>, <strong>Tejas Networks</strong>, and <strong>Zoho</strong>.
+                        </p>
 
-                <div class="status-badges fade-in delay-3" style="display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 2rem;">
-                    <span style="background: rgba(0, 242, 234, 0.1); border: 1px solid rgba(0, 242, 234, 0.3); color: var(--accent-primary); padding: 0.4rem 1rem; border-radius: 20px; font-size: 0.9rem; display: flex; align-items: center; gap: 0.5rem;">
-                        <i class="fas fa-briefcase"></i> Currently: Backend Engineer @ Equinix
-                    </span>
-                    <span style="background: rgba(255, 255, 255, 0.05); border: 1px solid var(--border-color); color: var(--text-secondary); padding: 0.4rem 1rem; border-radius: 20px; font-size: 0.9rem; display: flex; align-items: center; gap: 0.5rem;">
-                        <i class="fas fa-map-marker-alt"></i> Chennai, India
-                    </span>
+                        <div class="status-badges fade-in delay-3" style="display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 2rem;">
+                            <span style="background: rgba(0, 242, 234, 0.1); border: 1px solid rgba(0, 242, 234, 0.3); color: var(--accent-primary); padding: 0.4rem 1rem; border-radius: 20px; font-size: 0.9rem; display: flex; align-items: center; gap: 0.5rem;">
+                                <i class="fas fa-briefcase"></i> Currently: Backend Engineer @ Equinix
+                            </span>
+                            <span style="background: rgba(255, 255, 255, 0.05); border: 1px solid var(--border-color); color: var(--text-secondary); padding: 0.4rem 1rem; border-radius: 20px; font-size: 0.9rem; display: flex; align-items: center; gap: 0.5rem;">
+                                <i class="fas fa-map-marker-alt"></i> Chennai, India
+                            </span>
+                        </div>
+
+                        <div class="hero-actions fade-in delay-4">
+                            <a href="#projects" class="btn-primary">View Projects</a>
+                            <a href="#contact" class="btn-secondary">Contact Me</a>
+                            <button class="btn-secondary copy-email-btn" style="display: inline-flex; align-items: center; gap: 0.5rem;"><i class="far fa-copy"></i> Copy Email</button>
+                        </div>
+                        <div class="social-links fade-in delay-5">
+                            <a href="https://linkedin.com/in/sanjaykumar-it19" target="_blank" aria-label="LinkedIn"><i
+                                    class="fab fa-linkedin"></i></a>
+                            <a href="https://github.com/sanjaykumar-it19" target="_blank" aria-label="GitHub"><i
+                                    class="fab fa-github"></i></a>
+                            <a href="mailto:sanjaykumars.tnj@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Right Professional Headshot Avatar -->
+                    <div class="hero-avatar-container fade-in delay-2">
+                        <div class="hero-avatar-wrapper">
+                            <img src="profile.jpg" alt="Sanjay Kumar S - Backend Engineer" class="hero-avatar-img">
+                            
+                            <!-- Floating Tech Badges -->
+                            <div class="avatar-tech-tag tech-tag-1"><i class="fab fa-java"></i> Java 21</div>
+                            <div class="avatar-tech-tag tech-tag-2"><i class="fas fa-cubes"></i> Temporal</div>
+                            <div class="avatar-tech-tag tech-tag-3"><i class="fas fa-stream"></i> Kafka</div>
+
+                            <!-- Avatar Status Badge -->
+                            <div class="avatar-badge">
+                                <i class="fas fa-circle"></i> Open to Architecture & Engineering Innovations
+                            </div>
+                        </div>
+                    </div>
                 </div>
 
-                <div class="hero-actions fade-in delay-4">
-                    <a href="#projects" class="btn-primary">View Projects</a>
-                    <a href="#contact" class="btn-secondary">Contact Me</a>
-                </div>
-                <div class="social-links fade-in delay-5">
-                    <a href="https://linkedin.com/in/sanjaykumar-it19" target="_blank" aria-label="LinkedIn"><i
-                            class="fab fa-linkedin"></i></a>
-                    <a href="https://github.com/sanjaykumar-it19" target="_blank" aria-label="GitHub"><i
-                            class="fab fa-github"></i></a>
-                    <a href="mailto:sanjaykumars.tnj@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                <!-- Engineering Metrics Banner -->
+                <div class="metrics-banner fade-in delay-5">
+                    <div class="metric-card">
+                        <div class="metric-number">4+</div>
+                        <div class="metric-label">Years Backend Experience</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-number">96%</div>
+                        <div class="metric-label">Ticket Wait Time Reduction</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-number">30%</div>
+                        <div class="metric-label">System Performance Boost</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-number">400G</div>
+                        <div class="metric-label">DWDM Cards NMS Support</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-number">40%</div>
+                        <div class="metric-label">Security Posture Hardening</div>
+                    </div>
                 </div>
             </div>
+
             <div class="hero-background-shapes">
                 <div class="shape shape-1"></div>
                 <div class="shape shape-2"></div>
@@ -240,6 +290,80 @@
             </div>
         </section>
 
+        <!-- Architectural Patterns Showcase Section -->
+        <section id="architecture" class="section light-bg">
+            <div class="container">
+                <h2 class="section-title">Architectural Patterns</h2>
+                <p style="margin-bottom: 2rem; max-width: 800px; font-size: 1.1rem; color: var(--text-secondary);">
+                    Key distributed system concepts, design patterns, and engineering practices applied across production systems:
+                </p>
+                <div class="arch-grid">
+                    <div class="arch-card">
+                        <div class="arch-icon"><i class="fas fa-project-diagram"></i></div>
+                        <h3>Durable Workflow Orchestration</h3>
+                        <p>Leveraging <strong>Temporal</strong> to model long-running, multi-step business transactions with automatic retries, state persistence, and durable failure recovery.</p>
+                    </div>
+
+                    <div class="arch-card">
+                        <div class="arch-icon"><i class="fas fa-stream"></i></div>
+                        <h3>Event-Driven Microservices</h3>
+                        <p>Designing asynchronous messaging pipelines using <strong>Apache Kafka</strong> to decouple domain services, process real-time events, and enforce consistency.</p>
+                    </div>
+
+                    <div class="arch-card">
+                        <div class="arch-icon"><i class="fas fa-plug"></i></div>
+                        <h3>OpenAPI & Adapter Pattern</h3>
+                        <p>Enforcing API-first development with <strong>OpenAPI Generator</strong> and Hexagonal Architecture to isolate external vendor systems behind resilient adapters.</p>
+                    </div>
+
+                    <div class="arch-card">
+                        <div class="arch-icon"><i class="fas fa-shield-alt"></i></div>
+                        <h3>Security & Performance Hardening</h3>
+                        <p>Implementing OWASP-compliant CSRF defense, secure session cookies, PostgreSQL query indexing, and multithreaded stress-testing frameworks.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive CLI Terminal Section -->
+        <section id="terminal" class="section">
+            <div class="container">
+                <h2 class="section-title">Interactive Terminal</h2>
+                <p style="margin-bottom: 1rem; color: var(--text-secondary);">Explore details using quick command shortcuts or by typing commands directly:</p>
+                
+                <div class="terminal-window">
+                    <div class="terminal-header">
+                        <div class="terminal-dots">
+                            <div class="dot dot-red"></div>
+                            <div class="dot dot-yellow"></div>
+                            <div class="dot dot-green"></div>
+                        </div>
+                        <div class="terminal-title">sanjay-portfolio-cli ~ bash</div>
+                        <div></div>
+                    </div>
+
+                    <div class="terminal-actions">
+                        <button class="term-btn" data-cmd="help"><i class="fas fa-terminal"></i> help</button>
+                        <button class="term-btn" data-cmd="equinix"><i class="fas fa-briefcase"></i> equinix</button>
+                        <button class="term-btn" data-cmd="tejas"><i class="fas fa-network-wired"></i> tejas</button>
+                        <button class="term-btn" data-cmd="zoho"><i class="fas fa-database"></i> zoho</button>
+                        <button class="term-btn" data-cmd="skills"><i class="fas fa-code"></i> skills</button>
+                        <button class="term-btn" data-cmd="clear"><i class="fas fa-trash-alt"></i> clear</button>
+                    </div>
+
+                    <div class="terminal-body" id="terminal-body">
+                        <div class="terminal-line">Welcome to Sanjay Kumar's Interactive Portfolio CLI.</div>
+                        <div class="terminal-line">Type <span style="color: var(--accent-primary);">help</span> or click buttons above to explore profile data.</div>
+                    </div>
+
+                    <div class="terminal-input-wrapper">
+                        <span class="terminal-prompt-symbol">sanjay@backend:~$</span>
+                        <input type="text" id="terminal-input" class="terminal-input" placeholder="type command here..." autocomplete="off">
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- Projects Section -->
         <section id="projects" class="section light-bg">
             <div class="container">
@@ -288,7 +412,7 @@
         <section id="philosophy" class="section">
             <div class="container">
                 <h2 class="section-title">Engineering Philosophy</h2>
-                <p style="margin-bottom: 2rem; max-width: 800px; font-size: 1.1rem;">
+                <p style="margin-bottom: 2rem; max-width: 800px; font-size: 1.1rem; color: var(--text-secondary);">
                     I believe good backend engineering goes beyond writing code that works. A production system must be engineered with intent and resilience:
                 </p>
                 <div class="skills-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
@@ -354,7 +478,11 @@
             <div class="container text-center">
                 <h2>Let's Work Together</h2>
                 <p>Feel free to reach out for collaborations or to discuss distributed systems and backend engineering.</p>
-                <a href="mailto:sanjaykumars.tnj@gmail.com" class="btn-primary big-btn">Say Hello</a>
+                
+                <div style="display: flex; gap: 1rem; justify-content: center; align-items: center; flex-wrap: wrap;">
+                    <a href="mailto:sanjaykumars.tnj@gmail.com" class="btn-primary big-btn">Say Hello</a>
+                    <button class="btn-secondary big-btn copy-email-btn" style="cursor: pointer;"><i class="far fa-copy"></i> Copy Email</button>
+                </div>
 
                 <div class="footer-socials">
                     <a href="https://linkedin.com/in/sanjaykumar-it19" target="_blank" aria-label="LinkedIn"><i
